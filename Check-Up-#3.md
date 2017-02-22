@@ -1,0 +1,4 @@
+Third Check Up: During this time period I continued to work on my login and log off page. I was still constantly searching for ways that would allow my user to login but this time with the usage of php because that was now the only way that would allow me to create this page. I was able to find a page that actually seemed pretty concrete compared to the other video I found that actually didn't work. Finally I found a video where the man actually showed how to use php. Coding with him throughout all of the videos, I found that the code worked pretty much throughout the whole thing but in the end the code stopped working and I was very frustrated.
+
+
+I have pictures on my google docs
